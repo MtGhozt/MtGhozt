@@ -2,7 +2,7 @@
 
 # Hola, soy Matias 👋
 
-Estudiante de **Ingeniería en Computación** en el [TEC](https://www.tec.ac.cr/) 🇨🇷 (IV semestre) · San José, Costa Rica
+Estudiante de **Ingeniería en Computación** en el [TEC](https://www.tec.ac.cr/) 🇨🇷 (IV semestre) · Costa Rica
 
 Me gusta hacer herramientas que corren en tu propia máquina: sin cuentas, sin telemetría y sin mandar tus datos a la nube si no hace falta.
 
